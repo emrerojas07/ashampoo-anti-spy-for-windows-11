@@ -62,3 +62,4 @@ Turn on the automatic signature updates on day one and keep scheduled scans off 
 Ashampoo Anti Spy is a product of Ashampoo GmbH & Co. KG. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Windows 11 is a trademark of Microsoft Corporation. Scan results and interface labels may differ between versions.
 
 <!-- m:54197f860d -->
+
